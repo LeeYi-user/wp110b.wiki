@@ -1,3 +1,4 @@
+# Git Clone
 先前往 https://git-scm.com/downloads 下載`Git`並進行安裝  
 安裝完後再打開`Visual Studio Code`把終端機拉出來  
 拉出來後再點`+`號把`bash`打開  
@@ -9,3 +10,5 @@
   
 複製完後再返回剛才的終端機, 並輸入`git clone [剛剛複製的連結]`把專案複製到自己的電腦  
 最後, 就可以開始對該專案進行編輯了
+
+# Git Push
