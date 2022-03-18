@@ -17,8 +17,9 @@
 以及`git config --global user.name "LeeYi-user"`, 以便確認用戶名稱  
 
 ### 輸入完後, 再依序輸入以下指令:
-* git add -A
-* git commit -m "你想新增的註解"
-* git push origin master
+* `cd [專案資料夾]`
+* `git add -A`
+* `git commit -m [註解]`
+* `git push origin master`
 
 最後, 就可以回到github介面做確認了
