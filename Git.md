@@ -12,3 +12,13 @@
 最後, 就可以開始對該專案進行編輯了
 
 # Git Push
+先前往跟之前一樣的終端機, 然後
+輸入`git config --global user.email "khes60122@gmail.com"`, 以便建立電子信箱  
+以及`git config --global user.name "LeeYi-user"`, 以便確認用戶名稱  
+
+### 輸入完後, 再依序輸入以下指令:
+* git add -A
+* git commit -m "你想新增的註解"
+* git push origin master
+
+最後, 就可以回到github介面做確認了
