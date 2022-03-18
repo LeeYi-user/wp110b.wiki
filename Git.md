@@ -13,8 +13,8 @@
 
 # Git Push
 ### 先前往跟之前一樣的終端機, 然後輸入以下指令:
-* `git config --global user.email "khes60122@gmail.com"`
-* `git config --global user.name "LeeYi-user"`
+* `git config --global user.email [你的信箱]`
+* `git config --global user.name [你的名稱]`
 
 ### 輸入完後, 再依序輸入以下指令:
 * `cd [專案資料夾]`
