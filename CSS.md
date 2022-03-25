@@ -83,5 +83,5 @@ CSS明顯的缺點包括：
 # 練習
 為了能完全掌握CSS的基本語法，我特意用不同的方式來寫已經內建的東西。
 
-### 例如：用CSS的選擇器功能來設計按鈕
+### 例如：用選擇器功能來設計按鈕
 https://leeyi-user.github.io/wp110b/practice/button
