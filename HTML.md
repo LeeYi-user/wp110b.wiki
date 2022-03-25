@@ -75,5 +75,5 @@ HTML文件由巢狀的HTML元素構成。它們用HTML標籤表示，包含於�
 # 練習
 為了能完全掌握HTML的基本語法，我特意用不同的方式來寫已經內建的東西。
 
-### 例如：用`<table>`標籤來設計按鈕
+### 例如：用table標籤來設計按鈕
 https://leeyi-user.github.io/wp110b/practice/button
