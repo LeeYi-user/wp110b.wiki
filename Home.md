@@ -1,5 +1,5 @@
-1. [JavaScript](JavaScript)
-2. [Markdown](Markdown)
+1. [Markdown](Markdown)
+2. [JavaScript](JavaScript)
 3. [HTML](HTML)
 4. [CSS](CSS)
 5. [Git](Git)
