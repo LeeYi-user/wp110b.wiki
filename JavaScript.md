@@ -69,3 +69,6 @@ try { console.log("e"); } catch (e) {}  //這是正確的
 ```
 
 JavaScript被歸類為直譯語言，因為目前主流的引擎都是每次執行時載入程式碼並解譯。V8是將所有程式碼解譯後再開始執行，其他引擎則是逐行解譯（SpiderMonkey會將解譯過的指令暫存，以提高效能，稱為即時編譯），但由於V8的核心部份多數用JavaScript撰寫（而SpiderMonkey是用C++），因此在不同的測試上，兩者效能互有優劣。
+
+# 練習
+https://github.com/LeeYi-user/wp110b/tree/master/practice/javascript
