@@ -73,5 +73,5 @@ JavaScript被歸類為直譯語言，因為目前主流的引擎都是每次執�
 # 練習
 為了能完全掌握JavaScript的基本語法，我按照老師的課程進行了各式各樣的練習。
 
-### 例如：在Deno環境下做出微分公式
+### 例如：在Deno環境下寫出微分公式
 https://github.com/LeeYi-user/wp110b/blob/master/practice/javascript/df.js
