@@ -23,3 +23,8 @@
 * `git push origin master`
 
 最後, 就可以回到github介面做確認了
+
+# Git Pull
+### 如果要從本地端同步資料, 只需輸入以下指令:
+* `cd [專案資料夾]`
+* `git pull origin master`
